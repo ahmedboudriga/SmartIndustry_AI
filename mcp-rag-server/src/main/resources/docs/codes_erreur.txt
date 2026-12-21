@@ -1,0 +1,68 @@
+DOCUMENTATION DES CODES D'ERREUR - USINE SMARTINDUSTRY
+
+Ce document décrit les codes d'erreur affichés par les machines, leurs causes probables et la procédure de diagnostic à suivre. Toute intervention doit respecter les procédures de sécurité (consignation avant ouverture d'un capot).
+
+=== ERREUR E101 : PRESSION HYDRAULIQUE BASSE ===
+
+Machines concernées : M01 (presse hydraulique PH-200).
+Signification : la pression du circuit hydraulique est tombée sous 200 bar. La presse s'arrête.
+Gravité : moyenne à élevée.
+Causes probables :
+1. Fuite d'huile au niveau du joint du vérin.
+2. Filtre à huile colmaté.
+3. Niveau d'huile trop bas dans le réservoir.
+4. Pompe hydraulique usée.
+Procédure de diagnostic :
+1. Contrôler visuellement l'absence de fuite autour des vérins et des flexibles.
+2. Vérifier le niveau d'huile du réservoir et le compléter si besoin.
+3. Contrôler l'état du filtre à huile (référence FLT-PH200-02) et le remplacer s'il est colmaté.
+4. Mesurer la pression à la sortie de la pompe avec un manomètre.
+5. Si une fuite est trouvée au vérin, remplacer le joint JNT-PH200-01 en suivant la procédure du manuel M01.
+
+=== ERREUR E102 : SURCHAUFFE MOTEUR ===
+
+Machines concernées : M01, M02 et M04.
+Signification : la température du moteur a dépassé 85 degrés Celsius. La machine s'arrête pour protéger le moteur.
+Gravité : critique.
+Causes probables :
+1. Ventilateur ou grilles de refroidissement encrassés.
+2. Niveau d'huile bas ou huile trop ancienne (sur M01).
+3. Charge excessive ou fonctionnement continu à pleine puissance.
+4. Local mal ventilé (fréquent sur M04).
+5. Capteur de température défectueux.
+Procédure de diagnostic :
+1. Arrêter la machine et la laisser refroidir au moins 30 minutes.
+2. Consigner la machine, puis inspecter et nettoyer le ventilateur et les grilles.
+3. Vérifier le niveau et l'état de l'huile.
+4. Contrôler la ventilation du local et la charge de travail.
+5. Redémarrer à vide et surveiller la température pendant 15 minutes : elle doit rester entre 50 et 70 degrés Celsius.
+6. Si l'erreur réapparaît malgré un ventilateur propre, tester ou remplacer le capteur de température.
+
+=== ERREUR E205 : DÉFAUT CAPTEUR DE VITESSE ===
+
+Machines concernées : M02 (convoyeur) et M03 (robot soudeur).
+Signification : le signal du capteur de vitesse est absent ou incohérent.
+Gravité : moyenne.
+Causes probables : capteur mal aligné ou encrassé, câble du capteur coupé, connecteur oxydé.
+Procédure de diagnostic :
+1. Consigner la machine.
+2. Nettoyer le capteur et vérifier son alignement avec la cible sur le tambour.
+3. Contrôler le câble et le connecteur.
+4. Remplacer le capteur si le signal reste absent.
+
+=== ERREUR E310 : ERREUR DE COMMUNICATION AUTOMATE ===
+
+Machines concernées : M03 (robot soudeur) et toutes les machines pilotées par automate.
+Signification : la liaison réseau entre la machine et l'automate est interrompue.
+Gravité : critique (arrêt en position de sécurité).
+Causes probables :
+1. Câble réseau industriel défectueux (référence CAB-RS6-01 pour M03).
+2. Connecteur Ethernet desserré ou oxydé.
+3. Alimentation de l'automate instable.
+4. Conflit d'adresse IP sur le réseau.
+Procédure de diagnostic :
+1. Vérifier que l'automate est sous tension et que ses voyants sont normaux.
+2. Contrôler le branchement des connecteurs Ethernet aux deux extrémités.
+3. Tester le câble avec un testeur réseau et le remplacer s'il est défectueux.
+4. Vérifier la configuration IP de la machine et de l'automate.
+5. Redémarrer l'automate puis la machine.

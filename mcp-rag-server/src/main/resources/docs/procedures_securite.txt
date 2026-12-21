@@ -1,0 +1,39 @@
+PROCÉDURES DE SÉCURITÉ - INTERVENTIONS DE MAINTENANCE
+
+1. RÈGLE GÉNÉRALE
+
+Aucune intervention de maintenance ne doit être réalisée sur une machine sous tension ou sous pression. Toute intervention commence par la consignation de la machine. Seul un technicien habilité peut intervenir.
+
+2. PROCÉDURE DE CONSIGNATION (LOTO) EN 6 ÉTAPES
+
+Étape 1 : informer le responsable de production et les opérateurs de la zone.
+Étape 2 : arrêter la machine par la procédure normale d'arrêt.
+Étape 3 : couper l'alimentation électrique au sectionneur général de la machine.
+Étape 4 : poser un cadenas personnel et une étiquette avec le nom du technicien sur le sectionneur.
+Étape 5 : dissiper les énergies résiduelles : dépressuriser le circuit hydraulique ou pneumatique, décharger les accumulateurs, immobiliser les pièces mobiles.
+Étape 6 : vérifier l'absence de tension avec un détecteur de tension, puis tenter un redémarrage pour confirmer que la machine ne démarre pas.
+Seul le technicien qui a posé le cadenas est autorisé à le retirer.
+
+3. ÉQUIPEMENTS DE PROTECTION INDIVIDUELLE (EPI)
+
+Port obligatoire pour toute intervention : chaussures de sécurité, gants de protection, lunettes de protection et vêtements de travail ajustés. Casque obligatoire sous une charge suspendue. Protection auditive obligatoire à proximité du compresseur M04. Pour le soudage sur le robot M03 : masque de soudeur et gants isolants.
+
+4. RÈGLES SPÉCIFIQUES AUX CIRCUITS HYDRAULIQUES (M01)
+
+- Ne jamais desserrer un raccord ou un flexible tant que le circuit est sous pression : un jet d'huile à haute pression peut traverser la peau.
+- Laisser refroidir l'huile avant toute vidange : l'huile peut dépasser 60 degrés Celsius.
+- Ne jamais chercher une fuite avec la main : utiliser un carton.
+- Récupérer l'huile usagée dans un bac et la remettre au service de gestion des déchets.
+
+5. RÈGLES SPÉCIFIQUES AU ROBOT SOUDEUR (M03)
+
+- Avant d'entrer dans la cellule robotisée, mettre le robot à l'arrêt et consigner la machine.
+- Ne jamais deviner la trajectoire du bras : le robot peut redémarrer sans avertissement si la consignation n'est pas faite.
+- Ne jamais court-circuiter une barrière immatérielle ou un arrêt d'urgence.
+
+6. EN CAS D'ACCIDENT OU D'INCIDENT
+
+1. Appuyer sur l'arrêt d'urgence de la machine.
+2. Porter secours à la personne blessée sans se mettre en danger.
+3. Alerter le secouriste de l'usine et le responsable de production.
+4. Déclarer l'incident dans le registre de sécurité le jour même.

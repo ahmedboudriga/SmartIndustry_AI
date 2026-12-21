@@ -1,0 +1,31 @@
+MANUELS TECHNIQUES - MACHINES M02, M03 ET M04
+
+=== MACHINE M02 : CONVOYEUR À BANDE CB-50 (Atelier A) ===
+
+Le convoyeur CB-50 transporte les pièces entre la presse M01 et le poste de soudage. Il utilise une bande transporteuse de 8 mètres entraînée par un moteur de 3 kW. La vitesse nominale est de 0,5 mètre par seconde. Un capteur de vitesse situé sur le tambour d'entraînement surveille la rotation : en cas de défaut, l'erreur E205 apparaît.
+
+Maintenance de M02 :
+- Chaque semaine : vérifier la tension de la bande (flèche maximale de 15 mm au milieu) et son alignement.
+- Chaque mois : nettoyer les rouleaux, graisser les paliers, contrôler l'état du capteur de vitesse.
+- Tous les 12 mois : inspecter l'usure de la bande. Une bande déchirée ou fortement usée doit être remplacée (référence BND-CB50-01, durée de l'opération : 3 heures).
+Si la bande dérape, régler la tension avec les deux vis de rappel situées à l'extrémité du convoyeur.
+
+=== MACHINE M03 : ROBOT SOUDEUR RS-6 (Atelier B) ===
+
+Le robot RS-6 est un robot à six axes qui réalise le soudage à l'arc des pièces. Il est piloté par un automate programmable relié au réseau industriel de l'usine. La communication entre le robot et l'automate se fait par câble Ethernet industriel : en cas de perte de communication, l'erreur E310 apparaît et le robot s'arrête en position de sécurité.
+
+Maintenance de M03 :
+- Chaque jour : nettoyer la buse de soudage et vérifier le fil de soudure.
+- Chaque mois : contrôler les câbles du bras robotique, les connecteurs réseau (référence de câble de remplacement : CAB-RS6-01) et la lubrification des axes.
+- Chaque année : étalonner les six axes et sauvegarder le programme du robot.
+Seul un technicien habilité en robotique ou en automatisme peut intervenir sur le contrôleur du robot.
+
+=== MACHINE M04 : COMPRESSEUR D'AIR CA-30 (Local technique) ===
+
+Le compresseur CA-30 fournit l'air comprimé à une pression de 8 bar à l'ensemble des ateliers. Il est équipé d'un moteur de 30 kW, d'un réservoir de 500 litres et d'un pressostat.
+
+Maintenance de M04 :
+- Chaque jour : purger le condensat du réservoir.
+- Chaque mois : contrôler le pressostat et nettoyer le filtre d'aspiration.
+- Tous les 6 mois : vérifier le niveau d'huile et remplacer le filtre séparateur.
+Une surchauffe du moteur (erreur E102) sur M04 est le plus souvent due à un local technique mal ventilé ou à un filtre d'aspiration bouché.

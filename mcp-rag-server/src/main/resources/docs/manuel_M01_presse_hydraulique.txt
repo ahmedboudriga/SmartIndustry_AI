@@ -1,0 +1,55 @@
+MANUEL TECHNIQUE - MACHINE M01 - PRESSE HYDRAULIQUE PH-200
+Localisation : Atelier A. Date d'installation : 15 mars 2021.
+
+1. PRÉSENTATION
+
+La presse hydraulique PH-200 (code machine M01) sert à l'emboutissage et au formage de tôles. Elle est entraînée par un moteur électrique de 22 kW qui alimente une pompe hydraulique. La force maximale est de 200 tonnes. La pression nominale du circuit hydraulique est de 250 bar. Le réservoir contient 120 litres d'huile hydraulique ISO VG 46.
+
+Température normale du moteur en service : entre 50 et 70 degrés Celsius. Le seuil d'alarme est fixé à 85 degrés Celsius : au-delà, la machine s'arrête et affiche le code d'erreur E102 (surchauffe moteur). Si la pression du circuit descend sous 200 bar, la machine affiche le code E101 (pression hydraulique basse).
+
+2. MISE EN SERVICE ET ARRÊT
+
+Mise en service : vérifier que la zone est dégagée, contrôler le niveau d'huile sur la jauge du réservoir, mettre sous tension, attendre la fin de l'auto-test (environ 30 secondes), puis lancer un cycle à vide avant toute production.
+
+Arrêt : terminer le cycle en cours, ramener le piston en position haute, couper la pompe puis l'alimentation générale. Pour toute intervention de maintenance, appliquer d'abord la procédure de consignation décrite dans le document des procédures de sécurité.
+
+3. PROCÉDURE DE MAINTENANCE PRÉVENTIVE DE M01
+
+3.1 Maintenance quotidienne (opérateur, 5 minutes)
+- Contrôler visuellement l'absence de fuite d'huile sous la presse et autour des vérins.
+- Vérifier le niveau d'huile sur la jauge du réservoir.
+- Vérifier que les capots de protection et l'arrêt d'urgence fonctionnent.
+
+3.2 Maintenance hebdomadaire (technicien, 30 minutes)
+- Nettoyer les grilles et le ventilateur du moteur : un ventilateur encrassé est la cause la plus fréquente de l'erreur E102.
+- Contrôler la tension et l'état des flexibles hydrauliques.
+- Graisser les glissières de la traverse mobile.
+
+3.3 Maintenance mensuelle (technicien hydraulique, 1 heure)
+- Mesurer la pression du circuit avec le manomètre de contrôle : la valeur doit être de 250 bar plus ou moins 10 bar.
+- Contrôler l'état des joints de vérin et l'absence de suintement.
+- Vérifier le serrage des raccords hydrauliques.
+
+3.4 Maintenance semestrielle (technicien hydraulique, 2 à 3 heures)
+- Vidanger l'huile hydraulique du réservoir et la remplacer par de l'huile ISO VG 46 neuve.
+- Remplacer le filtre à huile (référence FLT-PH200-02).
+- Contrôler l'usure de la pompe et du moteur.
+- Noter l'intervention dans le registre de maintenance.
+
+4. PROCÉDURE DE REMPLACEMENT DU JOINT DE VÉRIN (référence JNT-PH200-01)
+
+Cette opération est nécessaire quand une fuite d'huile apparaît au niveau du vérin et provoque l'erreur E101. Durée estimée : 4 heures. Technicien requis : spécialiste hydraulique ou mécanicien habilité.
+
+Étape 1 : consigner la machine (voir procédures de sécurité), puis dépressuriser complètement le circuit hydraulique.
+Étape 2 : placer un bac de récupération sous le vérin et vidanger l'huile du vérin.
+Étape 3 : démonter le chapeau du vérin et extraire la tige.
+Étape 4 : retirer l'ancien joint, nettoyer la gorge et vérifier l'absence de rayure sur la tige.
+Étape 5 : monter le joint neuf JNT-PH200-01 sans l'étirer et en le lubrifiant avec de l'huile hydraulique propre.
+Étape 6 : remonter la tige et le chapeau, serrer les vis au couple de 120 N.m.
+Étape 7 : remplir le circuit, purger l'air, puis effectuer un cycle à vide et vérifier l'absence de fuite.
+Étape 8 : remettre la machine en service et enregistrer l'intervention.
+
+5. CAUSES FRÉQUENTES DE PANNE SUR M01
+
+- Erreur E101 (pression basse) : fuite au joint de vérin, filtre colmaté, niveau d'huile trop bas.
+- Erreur E102 (surchauffe moteur) : ventilateur ou grilles encrassés, huile trop ancienne, utilisation continue à pleine charge.
