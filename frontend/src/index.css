@@ -15,3 +15,10 @@ div.bulle.agent:not(:has(p, ul, ol)) { padding: 10px 14px; }
 .saisie input { flex: 1; padding: 10px; border: 1px solid #cbd2d9; border-radius: 6px; }
 .chat button { padding: 8px 14px; border: 1px solid #1d4ed8; border-radius: 6px; background: white; color: #1d4ed8; cursor: pointer; }
 .chat button:disabled { opacity: 0.5; cursor: default; }
+.gestion { overflow-x: auto; }
+.gestion form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.gestion input, .gestion select { padding: 8px; border: 1px solid #cbd2d9; border-radius: 6px; }
+.gestion button { margin-right: 4px; padding: 6px 10px; border: 1px solid #1d4ed8; border-radius: 6px; background: white; color: #1d4ed8; cursor: pointer; }
+.gestion table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.gestion th, .gestion td { padding: 8px; border-bottom: 1px solid #e4e7eb; text-align: left; }
+.erreur { color: #9b1c1c; }

@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Chat from './components/Chat.jsx'
+import Gestion from './components/Gestion.jsx'
 export default function App() {
   const [onglet, setOnglet] = useState('chat')
 
@@ -18,7 +19,7 @@ export default function App() {
         </header>
         <main>
             <div hidden={onglet !== 'chat'}><Chat /></div>
-            {onglet === 'gestion' && <p>Gestion (à venir)</p>}
+            {onglet === 'gestion' && <Gestion />}
         </main>
       </div>
   )
