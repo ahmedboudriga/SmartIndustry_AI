@@ -1,0 +1,6 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1f2933; }
+.app { max-width: 960px; margin: 0 auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+nav button { margin-left: 8px; padding: 8px 16px; border: 1px solid #1d4ed8; border-radius: 6px; background: white; color: #1d4ed8; cursor: pointer; }
+nav button.actif { background: #1d4ed8; color: white; }
+main { background: white; border-radius: 8px; padding: 16px; min-height: 60vh; }
