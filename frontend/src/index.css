@@ -4,3 +4,14 @@ header { display: flex; justify-content: space-between; align-items: center; fle
 nav button { margin-left: 8px; padding: 8px 16px; border: 1px solid #1d4ed8; border-radius: 6px; background: white; color: #1d4ed8; cursor: pointer; }
 nav button.actif { background: #1d4ed8; color: white; }
 main { background: white; border-radius: 8px; padding: 16px; min-height: 60vh; }
+.fil { height: 55vh; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 8px 0; }
+.bulle { max-width: 75%; padding: 2px 14px; border-radius: 12px; }
+.bulle.user { align-self: flex-end; background: #1d4ed8; color: white; }
+.bulle.agent { align-self: flex-start; background: #eef1f5; }
+.bulle.erreur { align-self: flex-start; background: #fde8e8; color: #9b1c1c; }
+div.bulle.agent:not(:has(p, ul, ol)) { padding: 10px 14px; }
+.exemples { display: flex; flex-wrap: wrap; gap: 8px; }
+.saisie { display: flex; gap: 8px; }
+.saisie input { flex: 1; padding: 10px; border: 1px solid #cbd2d9; border-radius: 6px; }
+.chat button { padding: 8px 14px; border: 1px solid #1d4ed8; border-radius: 6px; background: white; color: #1d4ed8; cursor: pointer; }
+.chat button:disabled { opacity: 0.5; cursor: default; }
